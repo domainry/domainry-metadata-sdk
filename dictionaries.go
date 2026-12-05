@@ -33,7 +33,7 @@ type DictionaryItem struct {
 }
 
 type DictionaryItemsQuery struct {
-	WorkspaceID   string
+	TenantID      string
 	DictionaryKey string
 	Locale        string
 }

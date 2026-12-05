@@ -3,14 +3,14 @@ package metadatasdk
 import "context"
 
 // LocalizedTextResourceSnapshot replaces the localized text projection for
-// one source-owned resource inside one Workspace.
+// one source-owned resource inside one Tenant.
 type LocalizedTextResourceSnapshot struct {
-	WorkspaceID string
-	EntityType  string
-	EntityKey   string
-	SourceKind  string
-	SourceID    string
-	Values      []LocalizedText
+	TenantID   string
+	EntityType string
+	EntityKey  string
+	SourceKind string
+	SourceID   string
+	Values     []LocalizedText
 }
 
 // LocalizationProjection is the narrow write boundary used by definition
